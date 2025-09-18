@@ -23,35 +23,6 @@ Built using **Flask + SQLAlchemy + Bootstrap** with multiple plagiarism algorith
 - 🎨 **Attractive UI/UX**
   - Bootstrap + custom CSS + animations
  
-  plagiarism-detector/
-│── backend/ # Flask backend
-│ ├── app.py
-│ ├── models.py
-│ ├── rabin_karp.py
-│ ├── cosine_sim.py
-│ ├── ngram.py
-│ ├── utils_preprocess.py
-│ ├── text_extraction.py
-│ ├── grammar_check.py
-│ └── ...
-│
-│── frontend/ # Templates + static files
-│ ├── templates/
-│ │ ├── base.html
-│ │ ├── login.html
-│ │ ├── register.html
-│ │ ├── dashboard.html
-│ │ ├── upload.html
-│ │ └── view_report.html
-│ └── static/
-│ ├── css/
-│ └── js/
-│
-│── requirements.txt # Dependencies
-│── README.md
-│── .gitignore
-
-
 ---
 
 ## 🚀 How to Run Locally
@@ -88,5 +59,6 @@ Backend → Flask, SQLAlchemy, Flask-Login
 Algorithms → Rabin-Karp, N-Gram, Cosine Similarity, MCDM
 Grammar → TextBlob, textstat
 Database → SQLite
+
 
 
