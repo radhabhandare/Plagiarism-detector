@@ -1,0 +1,6 @@
+.navbar {
+  background: linear-gradient(90deg, #4e73df, #224abe);
+}
+.nav-link, .navbar-brand {
+  color: #fff !important;
+}

@@ -1,0 +1,10 @@
+flask
+flask_sqlalchemy
+flask_login
+werkzeug
+textblob
+textstat
+nltk
+scikit-learn
+python-docx
+pdfplumber

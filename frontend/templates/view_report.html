@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow p-4 mb-4">
+  <h2 class="mb-3">Plagiarism Report</h2>
+
+  <h4>Plagiarism Analysis</h4>
+  <ul>
+    <li>Rabin-Karp Similarity: <b>{{ r.similarity_rk }} %</b></li>
+    <li>N-Gram Similarity: <b>{{ r.similarity_ng }} %</b></li>
+    <li>Cosine Similarity: <b>{{ r.similarity_cs }} %</b></li>
+  </ul>
+
+  <h4>Algorithm Scores (Fuzzy TOPSIS)</h4>
+  <ul>
+    <li>Rabin-Karp Score: {{ r.score_rk }}</li>
+    <li>N-Gram Score: {{ r.score_ng }}</li>
+    <li>Cosine Score: {{ r.score_cs }}</li>
+  </ul>
+
+  <h4>Grammar & Readability</h4>
+  <ul>
+    {% for issue in details.get("grammar", {}).get("issues", []) %}
+      <li>{{ issue }}</li>
+    {% endfor %}
+    <li><b>Readability Score:</b> {{ details.get("grammar", {}).get("readability") }}</li>
+  </ul>
+</div>
+{% endblock %}

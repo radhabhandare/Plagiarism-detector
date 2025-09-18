@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card shadow p-4">
+  <h2 class="mb-3">Upload or Paste Text</h2>
+  <form method="POST" enctype="multipart/form-data">
+    <div class="mb-3">
+      <label>Upload File (.txt, .docx, .pdf)</label>
+      <input type="file" class="form-control" name="file1">
+    </div>
+    <div class="mb-3">
+      <label>Or Paste Text</label>
+      <textarea class="form-control" name="textinput" rows="5"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Analyze</button>
+  </form>
+</div>
+{% endblock %}
